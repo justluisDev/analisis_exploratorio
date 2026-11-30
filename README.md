@@ -135,3 +135,8 @@ pip install -r requirements.txt
 
 ## 📄 Licencia
 Este proyecto se encuentra bajo la licencia **MIT**. Consulta el archivo [LICENSE](file:///Users/leonelmendiola/analisis_exploratorio/LICENSE) para obtener más detalles.
+
+
+---
+
+> Fork del Checkpoint 6 de Ciencia de datos (Hybridge). Notebooks revisados y ejecutados: limpieza de datos, EDA de IMDB y ejercicios de delitos.
